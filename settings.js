@@ -51,6 +51,8 @@ window.SITE = {
     fruit:        true,
     nettle:       true,
     story:        true,
+    house:        true,   // The house and its fire
+    words:        true,   // Say it in Bugun
     visit:        true,
   },
 
@@ -69,10 +71,10 @@ window.SITE = {
 
 
   /* ── HOW MANY BUGUN ─────────────────────────────────────────────
-     "about 1,500" is from 2018 reporting. The 2026 field record counts
-     2,075 people in twelve villages (2022). Ask the community which
-     number they use today, and write it here.                           */
-  people: "about 1,500",
+     The count made village by village in 2022 found 2,075 people in
+     twelve villages. (An older figure, about 1,500, is from 2018
+     reporting.) Ask the community which number they use today.           */
+  people: "about 2,000",
 
 
   /* ── THE BUGUN BIRD ───────────────────────────────────────────── */
@@ -83,7 +85,7 @@ window.SITE = {
 
   /* ── BIRD WATCHING ────────────────────────────────────────────── */
   birding: {
-    start:        "",   // where bird days begin, how far from Bichom, how you get there
+    start:        "The reserve starts at Lama Camp, which the Bugun call Sharua.",   // where bird days begin, how far from Bichom, how you get there
     how:          "",   // when you leave, how long you walk, where you wait
     aroundBichom: "",   // the birds around Bichom, from the guides' own sightings
     fee:          "",   // reserve entry fee today, e.g. "₹(amount) a person"
@@ -160,7 +162,7 @@ window.SITE = {
 
   /* ── BAMBOO ───────────────────────────────────────────────────── */
   bamboo: {
-    make:    "",   // what the families make, e.g. "(thing), (thing) and (thing)"
+    make:    "fish carriers, carrying baskets, bags, rice cleaners and strainers",   // what the families make, e.g. "(thing), (thing) and (thing)"
     youCan:  "",   // "watch", "try" or "buy"
     cooked:  "",   // what is cooked inside a bamboo tube, how, and for which meals or days
     cutting: "",   // where the bamboo is cut, and who may cut it
@@ -187,25 +189,27 @@ window.SITE = {
   /* ── NETTLE CLOTH ─────────────────────────────────────────────── */
   nettle: {
     name:        "Hanchaw",   // the Bugun name, as the field record writes it. Confirm with the makers.
-    makersWords: "",          // in the makers' own words: who made nettle cloth, who remembers how, who is making it again
-    makersName:  "",          // who said it, only with their yes
+    makersWords: "Hum apna haath mein limit hota hai.\nOur limit is in the hand.",   // the answer when asked whether the ash could be weighed
+    makersName:  "a maker at Bichom",   // put the name here once the maker says yes to this website
+    credit:      "Shown and explained by two makers, one of East Bichom and one of Dikhiyang.",   // put their names here once both say yes to this website
     forSale:     "",          // e.g. "Thread is sometimes for sale. Ask (who)."
   },
 
 
   /* ── OUR STORY ────────────────────────────────────────────────── */
   story: {
-    ourName:    "",   // what we call ourselves, as one sentence
-    elderWords: "",   // Bichom's story, in an elder's words, as they said it
-    elderName:  "",   // only if they agree to be named
+    ourName:    "The government list says Khowa. We call ourselves Bugun.",
+    showTale:   true,   // the basket story and the golden ladder. false takes both off until the elders have read them.
+    elderWords: "Hum log ek hi hain.\nWe are one.",   // in an elder's words, as they said it
+    elderName:  "an elder, 2026",   // a name only if they agree to be named
   },
 
 
   /* ── STAY AND VISIT ───────────────────────────────────────────── */
   visit: {
-    festival:    "",   // how Bichom keeps Pham Kho Sowai, e.g. "and in Bichom we (what)"
+    festival:    "",   // how Bichom keeps Pham Kho Sowai, as one sentence
     otherMonths: "",   // what the river, the walk and the light are like in the other months
-    reach:       "",   // nearest town, the road, how long the last stretch takes, where the vehicle stops
+    reach:       "The road in runs from Tenga, the market below Singchung, by way of Buragaon. The bus stand is in the middle of the village.",   // nearest town, the road, how long the last stretch takes, where the vehicle stops
   },
 
   // Extra rows for the year strip in "Stay and visit" (the fruit months, the
@@ -213,6 +217,36 @@ window.SITE = {
   // tone: "gold", "moss", "red", "rust" or "river".
   seasons: [
     // { label: "Oranges", months: [11, 12, 1], tone: "gold" },
+  ],
+
+  // Words for "Say it in Bugun". Copy a line to add one. If you record an
+  // elder saying it, put the mp3 in the audio folder and write its name in
+  // say, e.g. say: "khow" for audio/khow.mp3 (ask the speaker first).
+  words: [
+    { bugun: "Khow",       english: "Water" },
+    { bugun: "Pham",       english: "Mountain" },
+    { bugun: "Thap",       english: "The village" },
+    { bugun: "Goh Bugun",  english: "I am Bugun" },
+    { bugun: "Biveen",     english: "A guest" },
+    { bugun: "Sipyata",    english: "The fire place" },
+    { bugun: "Chang",      english: "The raised platform of the house" },
+    { bugun: "Subhaa",     english: "Corn" },
+    { bugun: "Bajarat",    english: "Oak, whose ash is used for the thread" },
+    { bugun: "Khinya",     english: "A nettle; any plant that stings" },
+    { bugun: "Buaa",       english: "A bag" },
+    { bugun: "Khangi",     english: "The bamboo basket of the story" },
+    { bugun: "Syriit",     english: "The carrying basket of women" },
+    { bugun: "Khiweh",     english: "The bamboo carrier for fish" },
+    { bugun: "Baraie",     english: "The household blade" },
+    { bugun: "Sai",        english: "To sieve" },
+    { bugun: "Chhauk",     english: "The spindle" },
+    { bugun: "Jya",        english: "A cord" },
+    { bugun: "Marok",      english: "The backstrap loom" },
+    { bugun: "Gale",       english: "The cloth that women wrap" },
+    { bugun: "Thabang",    english: "The drum" },
+    { bugun: "Khow lut",   english: "The yearly fish harvest" },
+    { bugun: "Nimiyang",   english: "The people, sitting together to decide" },
+    { bugun: "Sharua",     english: "Lama Camp, where the reserve starts" },
   ],
 
   homestay: {

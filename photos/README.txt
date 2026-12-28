@@ -35,9 +35,11 @@ Each part of the page has one big picture behind its words:
   Fruit, food and juice   art/fruit.svg  (a drawing)
                           Wanted: oranges, persimmons, guavas and amla on
                           the branch, or a shared meal
-  Nettle cloth            photos/fibre-plant.jpg
-  Our story               photos/bichom-road.jpg
+  Nettle cloth            photos/fibre-in-clay.jpg  (hands only)
+  Our story               art/golden-ladder.svg  (a drawing)
                           Wanted: a portrait, with consent
+  The house               photos/hearth-fire.jpg
+  Say it in Bugun         photos/bichom-valley.jpg
   Stay and visit          photos/homestay.jpg
   Map                     photos/bichom-aerial-2.jpg
 
@@ -49,10 +51,15 @@ Inside the words:
                           person shown for a yes.
   bamboo-bag.jpg          Bamboo
   food-bamboo-fire.jpg    Bamboo (cooked in bamboo)
-  fibre-*.jpg             Nettle cloth: the steps, from the Revival of
-                          Memory field record. Replace with the same name.
+  steps/01 to 10.jpg      Nettle cloth: the ten steps, from the report "The
+                          limit is in the hand". Hands and things, no faces.
+  steps/stem-*.jpg        Nettle cloth: the three colours of the stem
+  tools.jpg, fibre-thread.jpg   Nettle cloth
+  bichom-road.jpg         Our story
+  craft-round.jpg         The house (the drum, Thabang)
+  other fibre-*.jpg       Spare, no longer on the page
 
-  small/                  Small square copies for the five tiles on the
+  small/                  Small square copies for the seven tiles on the
                           home part. If you replace one of those photos,
                           tell Claude, or make a 480 x 480 copy here.
 

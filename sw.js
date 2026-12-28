@@ -1,7 +1,7 @@
 /* Bichom — keeps a copy of the site on the phone, so it still opens on a
    weak or missing signal. It always tries the network first, so visitors
    see the newest version whenever they are online. You don't need to edit it. */
-var CACHE = 'bichom-v1';
+var CACHE = 'bichom-v2';
 
 self.addEventListener('install', function(e){ self.skipWaiting(); });
 self.addEventListener('activate', function(e){

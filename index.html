@@ -15,13 +15,14 @@
 <link rel="apple-touch-icon" href="assets/icon-192.png">
 <link rel="preload" href="fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=7">
 <!--
   ══════════════════════════════════════════════════════════════
   The whole site is this one page. Scroll down and each part follows
   the last: Home, The Bugun bird, Bird watching, The Lichini walk, The
   rhododendron walk, The cave, The river, Sunrise and sunset, Bamboo,
-  Fruit food and juice, Nettle cloth, Our story, Stay and visit, Map.
+  Fruit food and juice, Nettle cloth, Our story, The house, The words,
+  Stay and visit, Map.
 
   The words are the community's. Change them here, then read the part
   aloud to the community again.
@@ -46,12 +47,14 @@
       <a class="cue" href="#bird"><i></i>Scroll</a>
     </header>
     <div class="paper">
-<p>We are the Bugun, <span data-set="people">about 1,500</span> people. We keep a forest, a river and a small bird that lives almost nowhere else. Come slowly. Stay a few nights. Walk with us.</p>
+<p>We are the Bugun, <span data-set="people">about 2,000</span> people. We keep a forest, a river and a small bird that lives almost nowhere else. Come slowly. Stay a few nights. Walk with us.</p>
 <ul class="tiles">
   <li data-tile="bird"><a href="#bird"><img src="art/liocichla.svg" alt="" loading="lazy"><span>Birds</span></a></li>
   <li data-tile="lichini"><a href="#lichini"><img src="photos/small/bichom-footbridge.jpg" alt="" loading="lazy"><span>Walks</span></a></li>
   <li data-tile="river"><a href="#river"><img src="photos/small/river-net-cast.jpg" alt="" loading="lazy"><span>The river</span></a></li>
   <li data-tile="bamboo"><a href="#bamboo"><img src="photos/small/bamboo-basket.jpg" alt="" loading="lazy"><span>Made here</span></a></li>
+  <li data-tile="story"><a href="#story"><img src="art/golden-ladder.svg" alt="" loading="lazy"><span>Our story</span></a></li>
+  <li data-tile="house"><a href="#house"><img src="photos/small/hearth-fire.jpg" alt="" loading="lazy"><span>The house</span></a></li>
   <li data-tile="visit"><a href="#visit"><img src="photos/small/homestay.jpg" alt="" loading="lazy"><span>Visit</span></a></li>
 </ul>
 <div class="btns">
@@ -140,7 +143,11 @@
     </header>
     <div class="paper">
 <p data-need>Start at <span data-set="lichini.start">[the Bichom view point or the homestay]</span>. Walk to Lichini village, crossing <span data-set="lichini.footbridges">[number]</span> footbridges on the way.</p>
-<p data-else>The walk goes from Bichom to Lichini village, on foot.</p>
+<p data-else>The walk goes from Bichom to Lichini village, on foot, about 8 km each way. The first half keeps close to the river and is almost level. Then a vehicle road begins, and from there it is uphill, about 850 metres in the last 4 km.</p>
+<figure class="profile" data-profile hidden>
+  <div class="profile__draw"></div>
+  <figcaption>The walk from the side, as our GPS measured it on 29 September 2026. Scroll, and it walks with you.</figcaption>
+</figure>
 <p data-need>It takes <span data-set="lichini.time">[hours]</span> each way and is <span data-set="lichini.effort">[easy / steady / steep]</span>.</p>
 <div data-need>
   <p>On the way you will pass:</p>
@@ -222,11 +229,12 @@
 <p data-else>Ask us about the fishing road and the nets.</p>
 <p data-need>In the <span data-set="river.when">[morning / evening]</span> people go down with their nets, and you can <span data-set="river.youCan">[watch / join, with a guide]</span>. <span data-need><span data-set="river.catch">[What is caught, in Bugun and in English, and in which season.]</span></span></p>
 <div class="note river-note" data-need><p><span data-set="river.rules">[A closed season, or a rule for visitors, as the community decides it.]</span></p></div>
+<p>The Bugun word for water is <b>khow</b>. The river has two names, <b>Diga Khow</b> and <b>Khatong Khow</b>: the first is the male, the second the female. Once a year, at the end of summer, comes <b>Khow lut</b>, the fish harvest. The young people decide the day among themselves.</p>
 <p>Please ask before you photograph a person, or what they have caught.</p>
 <div class="swipe">
   <figure class="tall">
     <img src="photos/river-net-gather.jpg" alt="A man standing in the river, gathering a green net, a bamboo basket at his side" width="1280" height="720" loading="lazy" style="object-position:40% 50%">
-    <figcaption>Gathering the net after a cast.</figcaption>
+    <figcaption>Gathering the net after a cast. On his side is the <b>Khiweh</b>, the bamboo carrier men take to the fishing.</figcaption>
   </figure>
   <figure class="tall">
     <img src="photos/river-rod-rock.jpg" alt="A man in a sun hat sitting on a rock by the river, holding a fishing rod" width="840" height="1120" loading="lazy">
@@ -303,11 +311,19 @@
     </header>
     <div class="paper">
 <p>Some of our families still work bamboo by hand<span data-need>, and they make <span data-set="bamboo.make">[what they make]</span></span>.<span data-need> You can <span data-set="bamboo.youCan">[watch / try / buy]</span>.</span> Please ask before you photograph anyone at work.</p>
-<p><b>Cooked in bamboo.</b> <span data-need><span data-set="bamboo.cooked">[What is cooked inside a bamboo tube, how it is done, and for which meals or days.]</span></span></p>
+<h3>What a house holds.</h3>
+<ul class="wares">
+  <li><b>Khiweh</b><span>Men carry it to the fishing, for the fish.</span></li>
+  <li><b>Syriit</b><span>Women carry potatoes and firewood in it, and most other things.</span></li>
+  <li><b>Thathaao</b><span>A bag for general use. The word for any bag is Buaa.</span></li>
+  <li><b>Bukaow</b><span>It cleans the rice, and does a good deal else.</span></li>
+  <li><b>Busueng</b><span>It stores vegetables, and drains boiled food.</span></li>
+</ul>
+<p><b>Cooked in bamboo.</b> Food is cooked in it too. The tubes stand in the embers. <span data-need><span data-set="bamboo.cooked">[What is cooked inside a bamboo tube, how it is done, and for which meals or days.]</span></span></p>
 <div class="swipe">
   <figure class="tall">
     <img src="photos/bamboo-bag.jpg" alt="A woven bag held up by its handles" width="900" height="1200" loading="lazy">
-    <figcaption>A woven bag, Bichom.</figcaption>
+    <figcaption><b>Thathaao</b>, a woven bag, Bichom.</figcaption>
   </figure>
   <figure class="tall">
     <img src="photos/food-bamboo-fire.jpg" alt="Bamboo tubes standing in the embers of a fire at night" width="1050" height="1400" loading="lazy">
@@ -352,61 +368,115 @@
 
 <!-- ════════════ Made here · Nettle cloth ════════════ -->
 <section class="ch" id="nettle">
-  <div class="ch__bg"><img src="photos/fibre-plant.jpg" alt="A hand holding a nettle stem with its leaves, in the forest" width="900" height="1200" loading="lazy"></div>
+  <div class="ch__bg"><img src="photos/fibre-in-clay.jpg" alt="A hand holding a hank of fibre covered in pale clay" width="1300" height="1386" loading="lazy"></div>
   <div class="ch__body">
     <header class="ch__head">
       <p class="kicker">Made here · Nettle cloth</p>
       <h2>Cloth from the nettle.</h2>
       <p class="say-row" data-say="nettle" data-say-label="the nettle" hidden></p>
-      <p class="cap">Shaung: a stem, held in the hand.</p>
+      <p class="cap">The fibre, heavy with clay. Bichom, October 2026.</p>
     </header>
     <div class="paper">
 <p class="name" data-need><b data-set="nettle.name">[The Bugun name for the nettle.]</b><span>the nettle</span></p>
 <blockquote data-need><span data-set="nettle.makersWords">[In the makers’ own words: who made nettle cloth, who remembers how, and who is making it again.]</span><cite data-need>— <span data-set="nettle.makersName">[who said it]</span></cite></blockquote>
+<p>Bugun houses once made thread from the bark of plants on the slopes around them. It went into bowstrings, fishing nets and cloth, and women tied their hair with it. Then another thread came up the hill from Assam, and the making stopped. A few hands have now brought it back.</p>
 <p>Here are the steps, as the people who do this work tell them.</p>
-<ol class="steps swipe">
+<div class="twelve" data-twelve aria-hidden="true">
+  <div class="twelve__bar"><i style="flex:1"></i><i class="sun1" style="flex:3.5"></i><i style="flex:1"></i><i class="sun1" style="flex:5.5"></i><i style="flex:1"></i></div>
+  <p><span>The stem</span><span>The thread</span></p>
+</div>
+<p class="small">About twelve days, if the makers’ times are added together. Eight to ten of them belong to the sun.</p>
+<ol class="steps swipe" data-steps>
   <li>
-    <img src="photos/fibre-plant.jpg" alt="A stem of Shaung held in the hand" width="900" height="1200" loading="lazy">
-    <h3>Cut and peel</h3>
-    <p>June to August, green stems only. Peeled and boiled the same day, or the bark goes hard.</p>
+    <img src="photos/steps/01.jpg" alt="A leaf of Hanchaw, the nettle, on a pale cloth" width="880" height="660" loading="lazy">
+    <h3>Knowing the plant</h3>
+    <p>The work begins with somebody who knows the plant where it stands. With Shaung the stem tells its age by its colour, and green is the one to take.</p>
+    <p class="done"><b>Done when</b> the plant is named where it stands.</p>
   </li>
   <li>
-    <img src="photos/fibre-boil.jpg" alt="Oak ash sieved into the pan" width="1400" height="732" loading="lazy">
-    <h3>Boil with oak ash</h3>
-    <p>An iron pan, sieved oak ash, seven to eight hours over a steady fire.</p>
+    <img src="photos/steps/02.jpg" alt="Long green ribbons of bark, off the stem" width="880" height="660" loading="lazy">
+    <h3>Cutting and peeling</h3>
+    <p>The new growth is cut in June, July and August with the <b>Baraie</b>, the household blade. The bark is peeled by hand from the top down, while it is still green.</p>
+    <p class="done"><b>Done when</b> it lifts in one long ribbon, and reaches the pan the same day.</p>
   </li>
   <li>
-    <img src="photos/fibre-dry.jpg" alt="Cleaned fibre, dried" width="1400" height="667" loading="lazy">
-    <h3>Beat, rinse, dry</h3>
-    <p>Struck on a rock at the river and rinsed until it washes white, then hung in the sun.</p>
+    <img src="photos/steps/03.jpg" alt="Bark in an iron pan, the water darkening around it" width="880" height="660" loading="lazy">
+    <h3>The pan and the ash</h3>
+    <p>It goes into an iron pan with water and the sieved ash of <b>Bajarat</b>, oak. It stays on the fire for seven to eight hours.</p>
+    <p class="done"><b>Done when</b> the bark is soft all through, and the skin comes away by itself.</p>
   </li>
   <li>
-    <img src="photos/fibre-clay.jpg" alt="Clay from the face, and after the sieve" width="1200" height="750" loading="lazy">
-    <h3>Clay</h3>
-    <p>A soft pale clay, dug and sieved, is worked in. Five or six days drying, then it is beaten out.</p>
+    <img src="photos/steps/04.jpg" alt="A flat wooden beater held up over the river" width="880" height="660" loading="lazy">
+    <h3>At the river</h3>
+    <p>On a rock it is struck with a flat wooden beater, rinsed, looked at, and struck again. The running water carries the loose skin away.</p>
+    <p class="done"><b>Done when</b> it washes out <i>safed-safed</i>, white, white.</p>
   </li>
   <li>
-    <img src="photos/fibre-card.jpg" alt="Carded fibre, opened in the hand" width="1200" height="750" loading="lazy">
-    <h3>Card</h3>
-    <p>Drawn between two toothed cards until the fibre opens.</p>
+    <img src="photos/steps/05.jpg" alt="Washed fibre hung on a line to dry" width="880" height="660" loading="lazy">
+    <h3>The first sun</h3>
+    <p>The washed fibre hangs in full sun for three or four days. Dried above a fire, it takes the colour of smoke.</p>
+    <p class="done"><b>Done when</b> it is dry right through, and loose in the hand.</p>
   </li>
   <li>
-    <img src="photos/fibre-spin.jpg" alt="The Chhauk, a bamboo spindle, with thread" width="1400" height="600" loading="lazy">
-    <h3>Spin</h3>
-    <p>On the Chhauk, a bamboo spindle with a hard seed for a whorl.</p>
+    <img src="photos/steps/06.jpg" alt="Two open hands: clay as it is dug, and after the sieve" width="880" height="660" loading="lazy">
+    <h3>The clay</h3>
+    <p>A soft clay is dug with the <b>Zhakham</b> and passed through the <b>Dhasai</b>. To sieve is <b>Sai</b>.</p>
+    <p class="done"><b>Done when</b> the powder is fine, soft and slippery.</p>
+  </li>
+  <li>
+    <img src="photos/steps/07.jpg" alt="Hands pressing fibre into grey clay paste in a pan" width="880" height="660" loading="lazy">
+    <h3>Putting the clay on</h3>
+    <p>Powder and a little water, within a limit. The fibre is worked into the paste with the whole hand.</p>
+    <p class="done"><b>Done when</b> every part is covered, grey-green and heavy.</p>
+  </li>
+  <li>
+    <img src="photos/steps/08.jpg" alt="A hand opening a mass of pale fibre" width="880" height="660" loading="lazy">
+    <h3>The second sun</h3>
+    <p>Five or six days more. Then the hank is struck until the clay leaves it as dust. Rain at this step spoils the batch.</p>
+    <p class="done"><b>Done when</b> no more dust flies.</p>
+  </li>
+  <li>
+    <img src="photos/steps/09.jpg" alt="Two hands holding a cloud of carded fibre" width="880" height="660" loading="lazy">
+    <h3>The cards</h3>
+    <p>A pair of cards with wire teeth opens the tangles and takes out the last of the clay.</p>
+    <p class="done"><b>Done when</b> the fibre is one open, even mass.</p>
+  </li>
+  <li>
+    <img src="photos/steps/10.jpg" alt="Pale thread drawn on to a bamboo spindle, beside brown thread" width="880" height="660" loading="lazy">
+    <h3>The Chhauk</h3>
+    <p>The spindle is a bamboo shaft with a hook cut into its head, and a hard seed, the <b>Tachhai</b>, for a weight. The fibre is drawn out while it turns.</p>
+    <p class="done"><b>Done when</b> the fibre draws without catching.</p>
   </li>
 </ol>
+<h3>Two threads, one spindle.</h3>
 <figure class="plate">
   <img src="photos/fibre-thread.jpg" alt="Two threads: brown Shaung and cream Hanchaw" width="1600" height="533" loading="lazy">
-  <figcaption>The thread: Shaung spins brown, Hanchaw pale cream.</figcaption>
+  <figcaption>Shaung spins brown, and is the stronger. Hanchaw comes pale and finer.</figcaption>
 </figure>
+<h3>Three colours on one stem.</h3>
+<p>With Shaung the stem tells its age. It can be taught in one look.</p>
+<ul class="stems">
+  <li><img src="photos/steps/stem-green.jpg" alt="A green stem" width="1000" height="360" loading="lazy"><b>Green</b><span>This year’s stem, the one to take. The thread comes white.</span></li>
+  <li><img src="photos/steps/stem-brown.jpg" alt="A brown stem" width="1000" height="360" loading="lazy"><b>Brown</b><span>It will do, with more work. The thread comes light brown.</span></li>
+  <li><img src="photos/steps/stem-grey.jpg" alt="An old grey stem" width="1000" height="360" loading="lazy"><b>Grey</b><span>The bark breaks partway. The thread comes light red.</span></li>
+</ul>
+<h3>Six plants, by the names the makers use.</h3>
+<ul class="leaves swipe">
+  <li><img src="art/leaf-hanchaw.webp" alt="Leaf of Hanchaw" loading="lazy"><b>Hanchaw</b><span>It stings. The pale thread, the finer of the two.</span></li>
+  <li><img src="art/leaf-shaung.webp" alt="Leaf of Shaung" loading="lazy"><b>Shaung</b><span>It does not sting. The bowstring and the fishing net.</span></li>
+  <li><img src="art/leaf-shaungmauh.webp" alt="Leaf of Shaungmauh" loading="lazy"><b>Shaungmauh</b><span>The one people kept, planted at the house.</span></li>
+  <li><img src="art/leaf-shaung-bamung.webp" alt="Leaf of Shaung Bamung" loading="lazy"><b>Shaung Bamung</b><span>The small one. Named for the fishing net.</span></li>
+  <li><img src="art/leaf-mikhilee.webp" alt="Leaf of Mikhilee" loading="lazy"><b>Mikhilee</b><span>Nobody remembered it. Two makers tried its bark, and it is the whitest of all.</span></li>
+  <li><svg viewBox="0 0 60 100" role="img" aria-label="No picture yet"><path d="M30 6C52 28 54 58 30 84 6 58 8 28 30 6ZM30 84V96M30 20V80"/></svg><b>Mikhisheat</b><span>Its neighbour, being tried by the same two makers.</span></li>
+</ul>
+<h3>The tools.</h3>
 <figure class="plate">
-  <img src="photos/fibre-leaves.jpg" alt="Leaves of the six fibre plants, side by side" width="1600" height="426" loading="lazy">
-  <figcaption>Six plants, six names, given in Bichom: Hanchaw, Shaung, Shaungmauh, Shaung Bamung, Mikhilee, Mikhisheat.</figcaption>
+  <img src="photos/tools.jpg" alt="Five tools on a pale ground: a curved blade, a flat beater, a small digging iron, a carrying bag and a sieve" width="1500" height="869" loading="lazy">
+  <figcaption>1 <b>Baraie</b>, the household blade. 2 The beater. 3 <b>Zhakham</b>, for digging the clay. 4 <b>Dhatau</b>, the men’s carrying bag. 5 <b>Dhasai</b>, the sieve.</figcaption>
 </figure>
 <div class="note"><p>We do not say where the nettle grows, and it is not for visitors to pick.</p></div>
 <p data-need><span data-set="nettle.forSale">[Is cloth for sale? Who to ask?]</span></p>
-<p class="small">The steps, plates and photographs are from <i>Revival of Memory</i>, a field record of Bugun fibre work at Bichom, September–October 2026.</p>
+<p class="small"><span data-need><span data-set="nettle.credit">[Who showed and explained this work]</span> </span>The steps, plates and photographs are from <i>The limit is in the hand</i> (Revival of Memory, 2026), a record of fieldwork at Bichom, 20 September to 11 October 2026.</p>
 <div class="btns">
   <a class="btn btn-wa" data-wa="nettle cloth" href="#write">Message us on WhatsApp</a>
 </div>
@@ -417,18 +487,198 @@
 
 <!-- ════════════ Our story ════════════ -->
 <section class="ch" id="story">
-  <div class="ch__bg"><img src="photos/bichom-road.jpg" alt="The village road at Bichom, with houses and hills behind" width="1050" height="1400" loading="lazy"></div>
+  <div class="ch__bg"><img src="art/golden-ladder.svg" alt="Drawing of a golden ladder of light coming down over the hills at dawn" width="1200" height="900" loading="lazy"></div>
   <div class="ch__body">
     <header class="ch__head">
       <p class="kicker">Our story</p>
       <h2>Who we are.</h2>
-      <p class="cap">The village road, Bichom.</p>
+      <p class="cap">The golden ladder, which one teller thinks was a ray of the sun. A drawing.</p>
     </header>
     <div class="paper">
-<p>We are the Bugun.<span data-need> <span data-set="story.ourName">[What we call ourselves.]</span></span> <span data-set="people" data-cap>About 1,500</span> of us live in the hills of West Kameng, and Singchung is our main village.</p>
+<p>We are the Bugun.<span data-need> <span data-set="story.ourName">[What we call ourselves.]</span></span> <span data-set="people" data-cap>About 2,000</span> of us live in the hills of West Kameng, and Singchung is our main village. Our language has no script. What we know is kept by saying it and by doing it.</p>
+
+<h3>Twelve villages.</h3>
+<ul class="villages" aria-label="The twelve Bugun villages and their people in 2022">
+  <li style="--w:100.0%;--i:0"><b>Singchung</b><i></i><span>450</span></li>
+  <li class=here style="--w:83.8%;--i:1"><b>Bichom</b><i></i><span>377</span></li>
+  <li style="--w:62.7%;--i:2"><b>Wanghoo</b><i></i><span>282</span></li>
+  <li style="--w:55.6%;--i:3"><b>New Kaspi</b><i></i><span>250</span></li>
+  <li style="--w:30.7%;--i:4"><b>Dikhiyang</b><i></i><span>138</span></li>
+  <li style="--w:27.6%;--i:5"><b>Lichini</b><i></i><span>124</span></li>
+  <li style="--w:26.7%;--i:6"><b>Magopam</b><i></i><span>120</span></li>
+  <li style="--w:21.8%;--i:7"><b>Sachida</b><i></i><span>98</span></li>
+  <li style="--w:21.3%;--i:8"><b>Ditching</b><i></i><span>96</span></li>
+  <li style="--w:18.2%;--i:9"><b>Namfri</b><i></i><span>82</span></li>
+  <li style="--w:7.3%;--i:10"><b>Ramu</b><i></i><span>33</span></li>
+  <li style="--w:5.6%;--i:11"><b>Chitu</b><i></i><span>25</span></li>
+</ul>
+<p class="small">2,075 people, counted village by village in 2022. Bichom is the second largest.</p>
+
+<div data-if="story.showTale">
+<h3>The basket, the tree and the gourds.</h3>
+<p>One telling of where the Bugun come from. The stories go by clan, the teller said, and each clan has its own.</p>
+<div class="tale" data-tale>
+  <div class="tale__stage">
+<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+  <linearGradient id="tn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2a30"/><stop offset=".62" stop-color="#4b5d5c"/><stop offset="1" stop-color="#c99a63"/></linearGradient>
+  <linearGradient id="tm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17252a"/><stop offset="1" stop-color="#35504a"/></linearGradient>
+  <linearGradient id="tf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1613"/><stop offset="1" stop-color="#53301d"/></linearGradient>
+  <linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd8bf"/><stop offset="1" stop-color="#f1e6c8"/></linearGradient>
+  <linearGradient id="td" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4d4a63"/><stop offset=".6" stop-color="#c77a52"/><stop offset="1" stop-color="#f0c37e"/></linearGradient>
+  <linearGradient id="tr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bcd3d3"/><stop offset="1" stop-color="#f3e6c4"/></linearGradient>
+  <radialGradient id="tglow"><stop offset="0" stop-color="#ffd58a" stop-opacity=".9"/><stop offset="1" stop-color="#ffd58a" stop-opacity="0"/></radialGradient>
+  <linearGradient id="tgourd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6d58a"/><stop offset="1" stop-color="#93a045"/></linearGradient>
+</defs>
+<!-- 1. the edge where the sky and the earth meet; the basket -->
+<g class="sc on"><rect width="400" height="300" fill="url(#tn)"/>
+  <g fill="#fff"><circle class="tw" cx="60" cy="40" r="1.4"/><circle class="tw b" cx="120" cy="76" r="1"/><circle class="tw c" cx="180" cy="30" r="1.6"/><circle class="tw" cx="250" cy="62" r="1.1"/><circle class="tw b" cx="310" cy="34" r="1.5"/><circle class="tw c" cx="352" cy="88" r="1.1"/><circle class="tw" cx="28" cy="104" r="1.1"/><circle class="tw c" cx="222" cy="108" r="1"/></g>
+  <circle cx="288" cy="196" r="92" fill="url(#tglow)"/><circle cx="288" cy="196" r="30" fill="#ffe9b8"/>
+  <path d="M0 206C60 186 110 200 170 192S300 200 400 184V300H0Z" fill="#2c3b36"/><path d="M0 236C80 214 160 234 230 222S340 226 400 214V300H0Z" fill="#1d2a26"/>
+  <path d="M288 226C262 236 250 246 206 254S150 276 128 300H190C204 280 236 266 262 252S292 236 294 226Z" fill="#cfa86c" opacity=".55"/>
+  <g class="khangi"><path d="M112 172C108 150 122 138 142 138S176 150 172 172" fill="none" stroke="#7a5a2f" stroke-width="4"/><path d="M104 176H180L168 250C166 256 118 256 116 250Z" fill="#c69a55"/><path d="M104 176H180M106 190H178M108 204H176M110 218H174M113 233H171M124 176L130 252M142 176V254M160 176L154 252" stroke="#7a5a2f" stroke-width="2.4" fill="none"/></g>
+  <g class="puff" fill="#e9d3a6"><circle cx="98" cy="252" r="5"/><circle cx="186" cy="250" r="6"/><circle cx="110" cy="262" r="4"/><circle cx="176" cy="262" r="4"/></g></g>
+<!-- 2. the tree, stripped; the rope -->
+<g class="sc"><rect width="400" height="300" fill="url(#tm)"/><circle cx="84" cy="66" r="24" fill="#e8ead2" opacity=".85"/><circle cx="94" cy="60" r="22" fill="#1d2d31"/>
+  <path d="M0 262C80 244 180 258 260 250S360 256 400 246V300H0Z" fill="#101a18"/>
+  <path d="M206 300C204 220 196 160 214 70L238 70C240 160 236 220 252 300Z" fill="#5b4230"/><path d="M213 236C211 190 207 150 217 104L233 104C236 150 234 190 238 236Z" fill="#e3c998"/>
+  <g class="peel" fill="none" stroke="#7d5a3c" stroke-width="7" stroke-linecap="round"><path d="M212 236C196 240 188 254 194 268S180 284 172 278"/><path d="M238 238C254 242 262 252 256 266S270 284 280 276"/></g>
+  <g class="canopy"><ellipse cx="224" cy="52" rx="108" ry="46" fill="#274536"/><ellipse cx="160" cy="70" rx="56" ry="30" fill="#2f5441"/><ellipse cx="292" cy="68" rx="60" ry="32" fill="#2f5441"/><ellipse cx="226" cy="32" rx="70" ry="28" fill="#3a6249"/></g>
+  <g class="rope"><path d="M284 84C287 130 281 170 285 214" fill="none" stroke="#e9d3a6" stroke-width="3.4" stroke-dasharray="7 3"/><path d="M285 214q6 8 0 14q-6-6 0-14" fill="#e9d3a6"/></g></g>
+<!-- 3. the thorn, and the heart in the fire -->
+<g class="sc"><rect width="400" height="300" fill="url(#tf)"/><circle class="heat" cx="214" cy="206" r="130" fill="url(#tglow)" opacity=".7"/>
+  <path d="M0 258C90 246 180 256 260 250S360 256 400 248V300H0Z" fill="#120d0a"/>
+  <g stroke="#0f0b09" stroke-width="7" stroke-linecap="round" fill="none"><path d="M-6 40C60 60 104 30 150 58"/><path d="M-6 118C40 112 66 136 104 124"/></g><g fill="#0f0b09"><path d="M40 52L48 20 56 51ZM82 45L84 76 94 44ZM116 46L128 16 132 50ZM30 116L36 92 46 117ZM68 129L66 154 80 128Z"/></g>
+  <g stroke="#3a2416" stroke-width="12" stroke-linecap="round"><path d="M158 252L268 236M164 236L270 254"/></g>
+  <path class="fl" d="M214 236C176 236 164 206 182 182 186 200 196 200 196 186 194 160 214 146 218 120 242 150 262 170 256 200 266 196 268 186 266 178 282 210 252 236 214 236Z" fill="#d9622b"/><path class="fl b" d="M216 236C194 236 188 214 202 198 206 208 212 206 212 196 214 182 222 176 224 162 238 184 248 196 242 214 238 230 228 236 216 236Z" fill="#f3b64a"/>
+  <g class="spark" fill="#ffd58a"><circle cx="206" cy="150" r="2.4"/><circle cx="230" cy="140" r="1.8"/><circle cx="248" cy="156" r="2.2"/><circle cx="190" cy="164" r="1.6"/><circle cx="222" cy="126" r="1.6"/></g></g>
+<!-- 4. the gourd plant -->
+<g class="sc"><rect width="400" height="300" fill="url(#tg)"/><path d="M0 256C90 240 190 256 270 246S360 250 400 242V300H0Z" fill="#6f7d49"/><path d="M160 262C190 252 236 252 262 262Z" fill="#3b2b1f"/>
+  <path class="vine" pathLength="1" d="M210 258C206 214 176 208 178 174S226 146 220 110 262 66 300 74" fill="none" stroke="#4f6333" stroke-width="5" stroke-linecap="round"/><path class="vine b" pathLength="1" d="M179 176C150 160 128 172 112 150M221 112C196 92 172 96 156 78M250 80C254 54 276 40 296 44" fill="none" stroke="#5d7440" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#6d8a45"><path class="pop" d="M112 150C94 146 88 126 100 114 118 120 122 136 112 150Z"/><path class="pop b" d="M156 78C136 78 126 62 134 46 152 48 162 62 156 78Z"/><path class="pop c" d="M296 44C314 32 334 40 338 56 322 66 304 62 296 44Z"/><path class="pop" d="M196 214C178 224 160 214 158 198 176 192 192 198 196 214Z"/><path class="pop c" d="M222 142C240 134 258 146 256 162 238 166 224 158 222 142Z"/></g>
+  <g class="pop d"><circle cx="300" cy="74" r="7" fill="#e9b13e"/><path d="M300 74m-16 0c4-8 12-8 16 0 4-8 12-8 16 0-4 8-12 8-16 0-4 8-12 8-16 0Z" fill="#fff8df"/></g>
+  <g class="gourd" style="transform-origin:112px 152px"><path d="M112 152V166" stroke="#5d7440" stroke-width="3"/><path d="M112 164C122 164 122 178 122 184 138 192 142 226 112 226S86 192 102 184C102 178 102 164 112 164Z" fill="url(#tgourd)"/></g>
+  <g class="gourd b" style="transform-origin:262px 160px"><path d="M256 160V176" stroke="#5d7440" stroke-width="3"/><path d="M256 174C267 174 267 190 267 196 285 205 288 242 256 242S227 205 245 196C245 190 245 174 256 174Z" fill="url(#tgourd)"/></g></g>
+<!-- 5. the platform of the house; food is ready -->
+<g class="sc"><rect width="400" height="300" fill="url(#td)"/><path d="M0 200C70 176 130 196 200 180S330 190 400 170V300H0Z" fill="#5a4a4a"/><path d="M0 252C90 240 220 254 400 240V300H0Z" fill="#2b2320"/>
+  <path d="M86 120L200 58 314 120Z" fill="#3a2c22"/><path d="M104 120H296V190H104Z" fill="#7a5a3a"/><path d="M104 132H296M104 146H296M104 160H296M104 174H296" stroke="#5f4329" stroke-width="2"/><path class="lamp" d="M222 132H268V190H222Z" fill="#ffd98f"/>
+  <path d="M70 190H336V200H70Z" fill="#a37b46"/><path d="M84 200V256M140 200V258M200 200V256M262 200V256M322 200V252" stroke="#4a3421" stroke-width="7"/>
+  <g transform="translate(118 146) scale(.62)"><path d="M12 0C22 0 22 16 22 22 38 30 42 72 12 72S-14 30 2 22C2 16 2 0 12 0Z" fill="url(#tgourd)"/></g><g transform="translate(160 150) scale(.58)"><path d="M12 0C22 0 22 16 22 22 38 30 42 72 12 72S-14 30 2 22C2 16 2 0 12 0Z" fill="url(#tgourd)"/></g>
+  <g><path d="M288 176H324C324 190 318 192 306 192S288 190 288 176Z" fill="#241a14"/><path d="M286 176H326" stroke="#4a3a2c" stroke-width="3"/><g class="steam" fill="none" stroke="#fff3dc" stroke-width="2.6" stroke-linecap="round"><path d="M298 168C292 160 304 154 298 146"/><path d="M308 166C302 156 314 150 308 140"/><path d="M318 168C312 160 324 154 318 146"/></g></g>
+  <g transform="translate(26 222)" fill="#1d1613"><path d="M8 11C14 8 28 9 35 9L39 3C41 0 45-1 48 1L57 6C58 8 56 10 53 10L47 11C46 14 43 16 41 18V30H37V20C30 21 21 21 16 19L14 30H10L10 18C7 16 7 13 8 11Z"/><path d="M43 1C40 4 40 9 42 12 46 10 47 5 45 1Z" fill="#4a3a30"/><path class="wag" d="M9 12C3 9 1 4 4-1" stroke="#1d1613" stroke-width="3" fill="none" stroke-linecap="round" style="transform-origin:9px 12px"/></g></g>
+<!-- 6. going up and coming down -->
+<g class="sc"><rect width="400" height="300" fill="url(#tr)"/><circle cx="80" cy="60" r="60" fill="url(#tglow)"/><circle cx="80" cy="60" r="20" fill="#ffe9b8"/>
+  <path d="M0 150C60 96 110 130 170 84S290 60 400 116V300H0Z" fill="#8aa08a"/><path d="M0 200C80 150 150 180 220 132S330 120 400 158V300H0Z" fill="#5f7a55"/><path d="M0 250C80 224 180 240 260 214S350 220 400 208V300H0Z" fill="#48613c"/>
+  <path class="water" d="M-10 268C60 250 120 276 200 262S330 252 410 266V300H-10Z" fill="#8fb0b4"/><path class="ripple" d="M10 280C60 270 110 290 170 280S290 272 390 284" fill="none" stroke="#eef6f4" stroke-width="2.4" stroke-dasharray="26 18"/>
+  <path d="M120 256C170 236 118 222 176 206S150 180 214 166 210 142 262 126 276 108 300 98" fill="none" stroke="#f3e6c4" stroke-width="4" stroke-dasharray="1 8" stroke-linecap="round"/>
+  <g class="trav"><circle class="go" r="5" fill="#a83f12"/><circle class="go b" r="5" fill="#e9b13e"/><circle class="go c" r="5" fill="#a83f12"/><circle class="go d" r="5" fill="#e9b13e"/></g>
+  <g fill="#6d8a45"><path d="M58 250C44 240 44 222 56 212 68 222 70 238 58 250ZM78 252C68 240 74 224 88 220 94 234 90 246 78 252ZM40 252C28 246 24 232 32 222 44 228 48 242 40 252Z"/></g>
+  <g fill="#2f4a37"><path d="M318 104l12-34 12 34ZM340 112l10-28 10 28ZM298 92l8-22 8 22Z"/></g>
+  <g class="homes" fill="#3a2c22"><path d="M196 226v-12l10-8 10 8v12ZM222 220v-12l10-8 10 8v12ZM174 236v-12l10-8 10 8v12ZM250 214v-12l10-8 10 8v12Z"/><g fill="#ffd98f"><rect x="203" y="217" width="5" height="5"/><rect x="229" y="211" width="5" height="5"/><rect x="181" y="227" width="5" height="5"/><rect x="257" y="205" width="5" height="5"/></g></g></g>
+</svg>
+    <ol class="tale__dots"><li class="on"></li><li></li><li></li><li></li><li></li><li></li></ol>
+  </div>
+  <div class="tale__steps">
+    <div class="tale__step" data-i="0"><p>A husband and wife came from a place called <b>Miphi</b>. Some say Miphi is heaven, and some say it is Assam. It is the edge where the sky and the earth meet. They carried a <b>Khangi</b>, a bamboo basket, and beat it clean at every place on the way.</p></div>
+    <div class="tale__step" data-i="1"><p>At one of these places the basket was left behind, and he went back for it. He knew a spirit would come for his wife, so he put her up in a tree. As he climbed down he stripped the bark, to make the trunk slippery. He left her a rope, to let down to nobody but him.</p></div>
+    <div class="tale__step" data-i="2"><p>The spirit had been listening. She climbed by a thorn, killed the wife, put on her shape, and waited. On the road he doubted her. If you are my wife, he said, swallow this thorn without a sound. She could not. He burnt her heart, and it burst in the fire.</p></div>
+    <div class="tale__step" data-i="3"><p>Some days later a gourd plant stood where the heart had burnt. He came back to it again and again. It climbed, it flowered, it bore fruit, and the fruit ripened. He laid the two gourds on the <b>Chang</b>, the raised platform of the house.</p></div>
+    <div class="tale__step" data-i="4"><p>He was living alone, and went hunting every day with his dogs. Now when he came home there was food ready. One day he hid, and two women came down from the platform. One went for water with a bamboo vessel, and the other gathered greens. They became his wives.</p></div>
+    <div class="tale__step" data-i="5"><p>Each bore a son and a daughter. The daughters grew potato and taro by the river, and the sons hunted in the hills. Know one another, their father said, and exchange what you have. From this going up and coming down there were marriages, and there were people. From there the Bugun begin.</p></div>
+  </div>
+</div>
+<p class="small">Told in Hindi at Bichom, 24 September 2026. Given in the teller’s own order, shortened, with nothing added. The teller is not named. The stories are the community’s own.</p>
+<h3>The golden ladder.</h3>
+<p>A second telling begins in the sky as well. The people came down to the earth by a golden ladder. But nobody has ever found the ladder, and the elders never said where it stood. So the teller looked for it in what everybody can see. The golden ladder, he thinks, must be the golden ray of the sun.</p>
+<p>The two stories do not agree, and they do not have to. Both are Bugun.</p>
+</div>
+
+<h3>How Bichom came together.</h3>
+<div class="hamlets" aria-hidden="true">
+  <figure><svg viewBox="0 0 120 38"><path style="--i:0" pathLength="1" d="M4 34V17L19 5 34 17V34ZM14 34V23H24V34"/><path style="--i:1" pathLength="1" d="M42 34V17L57 5 72 17V34ZM52 34V23H62V34"/><path style="--i:2" pathLength="1" d="M80 34V17L95 5 110 17V34ZM90 34V23H100V34"/></svg><figcaption>Ramu, three houses</figcaption></figure>
+  <figure><svg viewBox="0 0 196 38"><path style="--i:0" pathLength="1" d="M4 34V17L19 5 34 17V34ZM14 34V23H24V34"/><path style="--i:1" pathLength="1" d="M42 34V17L57 5 72 17V34ZM52 34V23H62V34"/><path style="--i:2" pathLength="1" d="M80 34V17L95 5 110 17V34ZM90 34V23H100V34"/><path style="--i:3" pathLength="1" d="M118 34V17L133 5 148 17V34ZM128 34V23H138V34"/><path style="--i:4" pathLength="1" d="M156 34V17L171 5 186 17V34ZM166 34V23H176V34"/></svg><figcaption>Chitu, five houses</figcaption></figure>
+</div>
+<p>An old Bugun village was small: five or six houses, the elders say, and ten at the most. In 1962 Ramu had three and Chitu had five, and no house stood empty. Lichini, Ramu, Chitu and Sachida were far from one another, each on its own ground. About 1987 the district made a model village, and people came to live at Bichom.</p>
+<figure class="tall">
+  <img src="photos/bichom-road.jpg" alt="The village road at Bichom, with houses and hills behind" width="1050" height="1400" loading="lazy">
+  <figcaption>The village road, Bichom.</figcaption>
+</figure>
 <blockquote data-need><span data-set="story.elderWords">[Bichom’s own story, in an elder’s words: how the families came here and what the place was called.]</span><cite data-need>— <span data-set="story.elderName">[the elder, only if they agree to be named]</span></cite></blockquote>
+<p>What is held in common is decided by the <b>Nimiyang</b>, the people sitting together. If the talk has to be in the other village, they go there. If it has to be here, the others come.</p>
 <div class="btns">
   <a class="btn btn-wa" data-wa="a visit" href="#write">Message us on WhatsApp</a>
+</div>
+    </div>
+    <div class="ch__after"></div>
+  </div>
+</section>
+
+<!-- ════════════ More · The house ════════════ -->
+<section class="ch" id="house">
+  <div class="ch__bg"><img src="photos/hearth-fire.jpg" alt="A wood fire under an iron pan" width="1200" height="1697" loading="lazy"></div>
+  <div class="ch__body">
+    <header class="ch__head">
+      <p class="kicker">Our story · The house</p>
+      <h2>The fire in the middle.</h2>
+      <p class="cap">The pan over the fire, Bichom.</p>
+    </header>
+    <div class="paper">
+<p>The hearth is the middle of a Bugun house. There may be two or three fire places in one kitchen, and above each hangs a rack in three layers. Tap the drawing.</p>
+<div class="hearth" data-hearth>
+<svg viewBox="0 0 360 330" role="group" aria-label="What stands over a fire, drawn from a house at Bichom">
+  <path d="M10 8H350" stroke="#4a3f33" stroke-width="5" stroke-linecap="round"/><path d="M80 8V236M280 8V236" stroke="#b9a988" stroke-width="2"/>
+  <path d="M10 318H350" stroke="#4a3f33" stroke-width="5" stroke-linecap="round"/>
+  <g class="smoke" fill="none" stroke="#8c7d68" stroke-width="3" stroke-linecap="round"><path d="M166 250C156 238 176 230 166 216"/><path d="M182 246C172 232 192 224 182 208"/><path d="M198 250C188 238 208 230 198 216"/></g>
+  <g class="hot" tabindex="0" role="button" data-w="Sutuang" data-m="The top. Stores are kept here."><rect x="60" y="22" width="240" height="66" fill="transparent"/><path d="M62 80H298" stroke="#d9bf8b" stroke-width="13" stroke-linecap="round"/><path d="M62 80H298" stroke="#8d7440" stroke-width="13" stroke-dasharray="1 46" /><path d="M130 72C116 72 114 54 126 48V36H138V48C150 54 148 72 134 72ZM196 72C180 72 178 50 198 50S216 72 200 72Z" fill="#c4b59b" stroke="#6b5f50" stroke-width="2"/></g>
+  <g class="hot" tabindex="0" role="button" data-w="Chiankatung" data-m="The middle rack. Meat hangs here, in the smoke."><rect x="60" y="100" width="240" height="66" fill="transparent"/><path d="M62 118H298" stroke="#d9bf8b" stroke-width="13" stroke-linecap="round"/><path d="M62 118H298" stroke="#8d7440" stroke-width="13" stroke-dasharray="1 46"/><g fill="#a2452c" stroke="#6b2a18" stroke-width="1.5"><path d="M100 127h10l-3 27h-4ZM128 127h10l-3 27h-4ZM156 127h10l-3 27h-4ZM184 127h10l-3 27h-4ZM212 127h10l-3 27h-4ZM240 127h10l-3 27h-4Z"/></g></g>
+  <g class="hot" tabindex="0" role="button" data-w="Chiankung" data-m="The lowest rack, in the heat. Firewood dries here."><rect x="60" y="166" width="240" height="44" fill="transparent"/><g fill="#a8824f" stroke="#5f4329" stroke-width="2"><circle cx="100" cy="187" r="9"/><circle cx="119" cy="187" r="9"/><circle cx="138" cy="187" r="9"/><circle cx="157" cy="187" r="9"/><circle cx="176" cy="187" r="9"/><circle cx="195" cy="187" r="9"/><circle cx="214" cy="187" r="9"/><circle cx="233" cy="187" r="9"/><circle cx="252" cy="187" r="9"/><circle cx="110" cy="173" r="9"/><circle cx="129" cy="173" r="9"/><circle cx="148" cy="173" r="9"/><circle cx="167" cy="173" r="9"/><circle cx="186" cy="173" r="9"/><circle cx="205" cy="173" r="9"/><circle cx="224" cy="173" r="9"/><circle cx="243" cy="173" r="9"/></g><path d="M62 202H298" stroke="#d9bf8b" stroke-width="13" stroke-linecap="round"/><path d="M62 202H298" stroke="#8d7440" stroke-width="13" stroke-dasharray="1 46"/></g>
+  <g class="hot" tabindex="0" role="button" data-w="Boonthrok" data-m="The bamboo stand over the fire."><rect x="104" y="250" width="152" height="68" fill="transparent"/><path d="M112 258H248" stroke="#d9bf8b" stroke-width="12" stroke-linecap="round"/><path d="M124 264V316M236 264V316" stroke="#d9bf8b" stroke-width="10"/><path d="M112 258H248M124 264V316M236 264V316" stroke="#8d7440" stroke-width="12" stroke-dasharray="1 26"/></g>
+  <g class="hot" tabindex="0" role="button" data-w="Sipyata" data-m="The fire, set in the floor. The bark for thread is boiled on this same fire, and its ash is the ash of this same wood."><rect x="134" y="268" width="92" height="50" fill="transparent"/><path d="M140 316C140 298 158 296 162 316ZM198 316C202 296 220 300 220 316Z" fill="#a99f8d"/><path class="fl" d="M180 316C160 316 156 300 166 288 168 298 174 296 174 288 174 278 184 274 184 262 198 278 206 288 202 300 200 312 192 316 180 316Z" fill="#d9622b"/><path class="fl b" d="M181 316C171 316 169 306 175 298 177 304 181 302 181 296 188 302 193 308 190 314 188 316 184 316 181 316Z" fill="#f6c05a"/></g>
+</svg>
+<p class="hearth__say" aria-live="polite"><b>Sipyata</b><span>The fire, set in the floor. The bark for thread is boiled on this same fire, and its ash is the ash of this same wood.</span></p>
+</div>
+<h3>Where a guest sits.</h3>
+<p>A guest is <b>Biveen</b>. The four sides of the kitchen are known by who sits there, and where a person sits says who that person is in the house.</p>
+<div class="hearth" data-hearth>
+<svg viewBox="0 0 360 222" role="group" aria-label="The plan of one house: four sides and two fires">
+  <path d="M20 20H340V202H20Z" fill="#ece4d6"/><path d="M20 88V20H340V88M340 134V202H20V134" fill="none" stroke="#4a3f33" stroke-width="5"/><path d="M80 20V150" stroke="#4a3f33" stroke-width="5"/>
+  <g class="embers2"><g fill="#a99f8d" stroke="#6b5f50" stroke-width="1.5"><circle cx="152" cy="104" r="8"/><circle cx="176" cy="104" r="8"/><circle cx="164" cy="124" r="8"/><circle cx="246" cy="104" r="8"/><circle cx="270" cy="104" r="8"/><circle cx="258" cy="124" r="8"/></g><circle class="em" cx="164" cy="111" r="7" fill="#d9622b"/><circle class="em b" cx="258" cy="111" r="7" fill="#d9622b"/></g>
+  <g class="hot side" tabindex="0" role="button" data-w="Sapiyang" data-m="For guests who are elders."><rect x="26" y="26" width="48" height="170" rx="8"/><text x="50" y="115" transform="rotate(-90 50 111)">Sapiyang</text></g>
+  <g class="hot side" tabindex="0" role="button" data-w="Hadung" data-m="For the younger guests."><rect x="90" y="28" width="196" height="50" rx="8"/><text x="188" y="58">Hadung</text></g>
+  <g class="hot side" tabindex="0" role="button" data-w="Haluaaa" data-m="For the man of the house."><rect x="90" y="146" width="196" height="50" rx="8"/><text x="188" y="176">Haluaaa</text></g>
+  <g class="hot side" tabindex="0" role="button" data-w="Razaet" data-m="Towards the back door, for the woman of the house and whoever is working."><rect x="292" y="28" width="42" height="168" rx="8"/><text x="313" y="115" transform="rotate(-90 313 111)">Razaet</text></g>
+  <g font-size="10" fill="#6b5f50" font-family="Source Sans 3,sans-serif"><text x="20" y="218">front door</text><text x="340" y="218" text-anchor="end">back door</text></g>
+</svg>
+<p class="hearth__say" aria-live="polite"><b>Hadung</b><span>For the younger guests.</span></p>
+</div>
+<p class="small">Drawn from a sketch made in one house on 21 September 2026. The words are written as they were heard.</p>
+<figure class="tall">
+  <img src="photos/craft-round.jpg" alt="A round drum with a skin head, held in one hand" width="1400" height="1050" loading="lazy" style="aspect-ratio:4/3">
+  <figcaption><b>Thabang</b>, the drum, with animal skin. For enjoyment, and for dance.</figcaption>
+</figure>
+<div class="btns">
+  <a class="btn btn-wa" data-wa="a meal in a Bugun house" href="#write">Message us on WhatsApp</a>
+</div>
+    </div>
+    <div class="ch__after"></div>
+  </div>
+</section>
+
+<!-- ════════════ More · Words (the list is in settings.js) ════════════ -->
+<section class="ch" id="words">
+  <div class="ch__bg"><img src="photos/bichom-valley.jpg" alt="Forested hills and a valley under a cloudy sky" width="1600" height="1200" loading="lazy"></div>
+  <div class="ch__body">
+    <header class="ch__head">
+      <p class="kicker">Our story · The words</p>
+      <h2>Say it in Bugun.</h2>
+      <p class="cap">The valley, from Bichom.</p>
+    </header>
+    <div class="paper">
+<p>There is no script, so a name lives in the mouth, and it moves a little from one mouth to the next. Tap a word to turn it over.</p>
+<ul class="wordgrid" data-words></ul>
+<p class="small">Written as they were given at Bichom, September and October 2026.</p>
+<div class="btns">
+  <a class="btn btn-wa" data-wa="learning a few words of Bugun" href="#write">Message us on WhatsApp</a>
 </div>
     </div>
     <div class="ch__after"></div>
@@ -445,12 +695,18 @@
       <p class="cap">The homestay, Bichom.</p>
     </header>
     <div class="paper">
-<p><b>When.</b> Birds are easiest to find in April and May, and guides take groups from October to May. Rhododendrons flower from about March to May. Our harvest festival, Pham Kho Sowai, is on 10 September in Singchung<span data-need> <span data-set="visit.festival">[and how Bichom keeps it]</span></span>.<span data-need> <span data-set="visit.otherMonths">[What the river, the walk and the light are like in the other months.]</span></span></p>
+<p><b>When.</b> Birds are easiest to find in April and May, and guides take groups from October to May. Rhododendrons flower from about March to May. Our harvest festival, Pham Kho Sowai, the yearly worship of mountain and river, opens on 10 September and closes on the 12th, with songs and dances, sports and the old games. The place changes every year, and a meeting decides it.<span data-need> <span data-set="visit.festival">[How Bichom keeps it.]</span></span><span data-need> <span data-set="visit.otherMonths">[What the river, the walk and the light are like in the other months.]</span></span></p>
+<div class="almanac" data-almanac hidden>
+  <div class="almanac__scene"></div>
+  <div class="almanac__bar"><button type="button" class="almanac__play" aria-label="Play the year">❚❚</button><input type="range" min="1" max="12" step="1" value="1" aria-label="Month"></div>
+</div>
 <div class="year" data-year hidden>
   <div class="year__row" data-months="10 11 12 1 2 3 4 5" data-tone="moss2">Bird guides take groups</div>
   <div class="year__row" data-months="4 5" data-tone="moss">Easiest months for the bird</div>
   <div class="year__row" data-months="3 4 5" data-tone="red">Rhododendrons in flower</div>
-  <div class="year__row" data-months="9" data-tone="rust">Pham Kho Sowai, 10 September</div>
+  <div class="year__row" data-months="6 7 8" data-tone="river">The rains, and the nettle is cut</div>
+  <div class="year__row" data-months="9" data-tone="gold">Khow lut, the fish harvest</div>
+  <div class="year__row" data-months="9" data-tone="rust">Pham Kho Sowai, 10 to 12 September</div>
 </div>
 <p><b>How to reach us.</b> <span data-need><span data-set="visit.reach">[Nearest town, the road, how long the last stretch takes, and where the vehicle stops.]</span></span> <a href="#map">See the map</a>, or <a data-village-map href="https://www.google.com/maps/search/?api=1&amp;query=27.311,92.592" target="_blank" rel="noopener">open Bichom village in Google Maps</a>.</p>
 <p><b>Permits.</b> Indian citizens who are not from Arunachal need an Inner Line Permit, which tourists can request online through the state’s <a data-permit-link href="#">e-ILP portal</a>. Visitors from other countries need a Protected Area Permit. Please check <a href="https://arunpol.nic.in/ilp.html" target="_blank" rel="noopener">the official page</a> before you travel, because the rules change.</p>
@@ -473,9 +729,17 @@
 </ul>
 <p id="write"><b>Write to us.</b> <span data-need><span data-need><span data-set="contactName">[Name]</span>, </span>WhatsApp <span data-number>[number]</span>.</span></p>
 <p data-else>Our WhatsApp number is coming soon.</p>
+<form class="planner" data-planner hidden>
+  <p class="planner__t">Tell us what you have in mind. It writes the message for you.</p>
+  <div class="planner__row"><label>Arriving<input type="date" name="from"></label><label>Leaving<input type="date" name="to"></label></div>
+  <div class="planner__row"><span class="planner__l">People</span><span class="stepper"><button type="button" data-step="-1" aria-label="One fewer">−</button><output>2</output><button type="button" data-step="1" aria-label="One more">+</button></span></div>
+  <fieldset><legend>We would like</legend><div class="chips"></div></fieldset>
+  <div class="bubble" aria-live="polite"></div>
+</form>
 <div class="btns">
-  <a class="btn btn-wa" data-wa="" href="#write">Message us on WhatsApp</a>
+  <a class="btn btn-wa" data-wa="" data-planned href="#write">Send this on WhatsApp</a>
 </div>
+<p class="small">It opens in your own WhatsApp. Nothing is kept on this page.</p>
     </div>
     <div class="ch__after"></div>
   </div>
@@ -491,10 +755,15 @@
       <p class="cap">Bichom village from above.</p>
     </header>
     <div class="paper">
-<p>Numbered on the map, listed underneath. We show only public places: villages, footbridges, the view point and the road. Homes, farms, shops, fishing spots and the places where the nettle grows are left off.</p>
+<p>Bichom sits on a tongue of land where two rivers meet. The main road comes in from above the village, turns tightly on itself, and leaves by the bridge.</p>
 <div class="maptabs" role="tablist" aria-label="Which map">
-  <button type="button" role="tab" aria-selected="true" aria-controls="map-valley">Around Bichom</button>
+  <button type="button" role="tab" aria-selected="true" aria-controls="map-village">The village</button>
+  <button type="button" role="tab" aria-selected="false" aria-controls="map-valley">Around it</button>
   <button type="button" role="tab" aria-selected="false" aria-controls="map-road">The road in</button>
+</div>
+<div id="map-village" data-map="village" hidden>
+  <div class="map"></div>
+  <ol class="places"></ol>
 </div>
 <div id="map-valley" data-map="valley" hidden>
   <div class="map"></div>
@@ -504,7 +773,7 @@
   <div class="map"></div>
   <ol class="places"></ol>
 </div>
-<p class="small">Points from our own field map, September–October 2026. Tap “Open in Google Maps” for directions.</p>
+<p class="small">From our own field map and the chart of the village, September–October 2026. We show only public places. Homes, farms, shops, fishing spots and the places where the nettle grows are left off.</p>
 <div class="btns">
   <a class="btn btn-wa" data-wa="" href="#write">Message us on WhatsApp</a>
 </div>
@@ -520,7 +789,8 @@
     <div class="sources">
       <p>Sources</p>
       <ul>
-        <li><a href="https://news.mongabay.com/2018/12/from-a-new-bird-to-a-new-community-reserve-indias-tribe-sets-example/" target="_blank" rel="noopener">Mongabay, 2018</a>: the 1995 and 2006 dates, the 2017 reserve and its 17 km², the patrollers, about 1,500 Bugun.</li>
+        <li><i>The limit is in the hand: stories, plants and thread among the Bugun of Bichom</i> (Revival of Memory, 2026): the twelve villages and the 2022 count (from Padu, 2025), the stories, the house, the words, the plants and the ten steps.</li>
+        <li><a href="https://news.mongabay.com/2018/12/from-a-new-bird-to-a-new-community-reserve-indias-tribe-sets-example/" target="_blank" rel="noopener">Mongabay, 2018</a>: the 1995 and 2006 dates, the 2017 reserve and its 17 km², the patrollers.</li>
         <li><a href="https://sites.iiserpune.ac.in/~rathreya/Eaglenest/abc_sbvcr.html" target="_blank" rel="noopener">IISER Pune, Eaglenest project</a>: where the reserve lies, between Singchung and Eaglenest.</li>
         <li><a href="https://dialogue.earth/en/nature/bugun-liocichla-birders-paradise/" target="_blank" rel="noopener">Dialogue Earth</a>: the other birds, the October to May guiding season.</li>
         <li><a href="https://ruralindiaonline.org/te/articles/on-the-wings-of-the-bugun-liocichla" target="_blank" rel="noopener">People’s Archive of Rural India</a>: Eaglenest’s 600 kinds of bird.</li>
@@ -534,8 +804,9 @@
     </div>
   </div>
 </footer>
-<script src="settings.js"></script>
-<script src="places.js"></script>
-<script src="assets/site.js"></script>
+<script src="settings.js?v=7"></script>
+<script src="places.js?v=7"></script>
+<script src="assets/site.js?v=7"></script>
+<script src="assets/scenes.js?v=7"></script>
 </body>
 </html>

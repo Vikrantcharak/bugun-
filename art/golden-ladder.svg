@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Drawing of a golden ladder of light coming down over the hills at dawn">
+<title>The golden ladder (a drawing)</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121d2b"/><stop offset=".35" stop-color="#34435a"/><stop offset=".6" stop-color="#9c6d62"/><stop offset=".78" stop-color="#eab36c"/></linearGradient>
+<radialGradient id="sun"><stop offset="0" stop-color="#fff1c9"/><stop offset=".25" stop-color="#ffd98a" stop-opacity=".8"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient>
+<linearGradient id="ray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe6a6" stop-opacity="0"/><stop offset=".3" stop-color="#ffe6a6" stop-opacity=".5"/><stop offset="1" stop-color="#ffd27a" stop-opacity=".08"/></linearGradient>
+<radialGradient id="m"><stop offset="0" stop-color="#ffe9c4" stop-opacity=".6"/><stop offset="1" stop-color="#ffe9c4" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+.r{animation:r 9s ease-in-out infinite alternate}.r2{animation-delay:-3s}.r3{animation-delay:-6s}
+@keyframes r{from{opacity:.35}to{opacity:1}}
+.rung{opacity:.15;animation:step 6s linear infinite}
+@keyframes step{0%{opacity:.12}12%{opacity:1}40%,100%{opacity:.12}}
+.s{animation:tw 4s ease-in-out infinite alternate}.s2{animation-delay:-1.4s}.s3{animation-delay:-2.7s}
+@keyframes tw{from{opacity:.2}to{opacity:1}}
+.mist{animation:d 34s ease-in-out infinite alternate}@keyframes d{from{transform:translateX(-60px)}to{transform:translateX(70px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.rung{opacity:.6}}
+</style>
+<rect width="1200" height="900" fill="url(#sky)"/>
+<g fill="#fff"><g class="s"><circle cx="120" cy="90" r="2"/><circle cx="420" cy="60" r="1.6"/><circle cx="300" cy="190" r="1.8"/><circle cx="980" cy="80" r="2.2"/><circle cx="1100" cy="210" r="1.5"/></g><g class="s s2"><circle cx="210" cy="140" r="1.4"/><circle cx="520" cy="130" r="1.8"/><circle cx="760" cy="60" r="1.5"/><circle cx="1050" cy="140" r="1.7"/><circle cx="80" cy="240" r="1.6"/></g><g class="s s3"><circle cx="360" cy="110" r="2.2"/><circle cx="640" cy="50" r="1.6"/><circle cx="880" cy="150" r="1.4"/><circle cx="160" cy="300" r="1.5"/><circle cx="1140" cy="60" r="1.8"/></g></g>
+<circle cx="600" cy="600" r="420" fill="url(#sun)" opacity=".75"/>
+<g fill="url(#ray)"><path class="r" d="M600 -40L470 680H730Z"/><path class="r r2" d="M560 -40L250 700H380Z"/><path class="r r3" d="M640 -40L840 700H960Z"/></g>
+<g stroke="#ffe7ad" stroke-linecap="round" fill="none"><path d="M584 20L548 640M618 20L652 640" stroke-width="5" opacity=".75"/><g stroke-width="5">
+<path class="rung" style="animation-delay:-6.0s" d="M582 49H620"/><path class="rung" style="animation-delay:-5.7s" d="M580 96H622"/><path class="rung" style="animation-delay:-5.4s" d="M577 144H625"/><path class="rung" style="animation-delay:-5.1s" d="M574 192H627"/><path class="rung" style="animation-delay:-4.8s" d="M571 239H630"/><path class="rung" style="animation-delay:-4.5s" d="M568 287H633"/><path class="rung" style="animation-delay:-4.2s" d="M566 335H635"/><path class="rung" style="animation-delay:-3.9s" d="M563 382H638"/><path class="rung" style="animation-delay:-3.6s" d="M560 430H640"/><path class="rung" style="animation-delay:-3.3s" d="M557 478H643"/><path class="rung" style="animation-delay:-3.0s" d="M555 526H646"/><path class="rung" style="animation-delay:-2.7s" d="M552 573H648"/><path class="rung" style="animation-delay:-2.4s" d="M549 621H651"/></g></g>
+<path d="M0 640C140 590 260 630 400 596S640 640 760 612 1020 570 1200 616V900H0Z" fill="#6e5c5e"/>
+<ellipse class="mist" cx="600" cy="690" rx="800" ry="56" fill="url(#m)"/>
+<path d="M0 716C180 676 330 716 520 690S880 720 1200 672V900H0Z" fill="#45484f"/>
+<path d="M0 794C220 752 420 790 620 764S980 780 1200 746V900H0Z" fill="#2b3335"/>
+<g fill="#1a2122"><path d="M0 858C260 830 520 850 760 828S1080 826 1200 818V900H0Z"/><path d="M150 846l16-58 16 58zM186 842l12-42 12 42zM1000 824l15-56 15 56zM1034 822l11-40 11 40zM820 830l10-36 10 36z"/></g>
+</svg>

@@ -14,3 +14,6 @@ Upload a file with exactly one of these names and a small
   cave.mp3        the cave's name    (The cave)
 
 More names (places, dishes) can be added: tell Claude which one.
+
+For a card in "Say it in Bugun", use any short name and write it next to
+the word in settings.js, e.g. say: "khow" for khow.mp3.

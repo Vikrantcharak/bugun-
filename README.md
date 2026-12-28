@@ -11,12 +11,13 @@ person in Bichom can keep it alive.
 |---|---|---|
 | `settings.js` | WhatsApp number, which parts are open, and every fact only the hosts can give | **Yes, this is the one** |
 | `index.html` | The whole site: one long page, and the words of every part | Only to change words |
-| `places.js` | Places on the two maps (from the field KML), and the road in | When you add map points |
+| `places.js` | Places on the three maps (from the field KML), the road in, and the drawn village (rivers, roads, paths) | When you add map points |
 | `photos/` | The photos. Names are in `photos/README.txt` | **Yes** |
 | `art/` | Moving drawings used until real photos exist (the bird, rhododendrons, fruit, sunrise) | Replace with photos later |
 | `audio/` | "Say the name" recordings. See `audio/README.txt` | Optional |
 | `videos/` | Short clips of the river and the nets. See `videos/README.txt` | Optional |
-| `assets/`, `fonts/`, `404.html`, `sw.js`, `manifest.webmanifest` | The look, the script, old page addresses, the phone app | No |
+| `assets/` | The look (`site.css`), the page (`site.js`) and the living scenes (`scenes.js`) | No |
+| `fonts/`, `404.html`, `sw.js`, `manifest.webmanifest` | The look, the script, old page addresses, the phone app | No |
 
 ## One long page
 
@@ -41,8 +42,10 @@ like an app, and once opened it still works on a weak or missing signal.
 | 10 | Fruit, food and juice | Made here | What grows here and what we eat |
 | 11 | Nettle cloth | Made here | How the nettle becomes thread |
 | 12 | Our story | More | Who the Bugun are, in the elders' words |
-| 13 | Stay and visit | Visit | When, how to reach us, permits, rules, contact |
-| 14 | Map | More | Two maps: around Bichom, and the road in from Tenga |
+| 13 | The house and its fire | More | The hearth, its rack, and where a guest sits |
+| 14 | Say it in Bugun | More | Word cards, from `words` in `settings.js` |
+| 15 | Stay and visit | Visit | When, how to reach us, permits, rules, and a planner that writes the WhatsApp message |
+| 16 | Map | More | Three maps: the village, around it, and the road in from Tenga |
 
 **What moves.** The drawings are alive: the bird blinks and tilts its head,
 petals fall from the rhododendron, the sun climbs over the ridges, light passes
@@ -53,7 +56,19 @@ drops its pins; the sunrise table grows a bar of daylight for each month; and
 fruit months under `seasons` in `settings.js`). All of it is light enough for a
 weak signal, and a phone set to "reduce motion" gets the still version.
 
-All thirteen parts are open. To hold one back, change it to `false` under
+**The living scenes** (`assets/scenes.js`): the first picture shows the time at
+Bichom now and takes its light; embers, mist and dust drift over the pictures;
+a walker climbs to Lichini as you scroll, on heights from the GPS track of
+29 September 2026; the basket story changes its picture with the words; the
+hearth and the house plan answer a tap; the valley changes month by month.
+
+**From the report "The limit is in the hand" (2026):** the twelve villages, the
+stories, the house, the words, the ten steps, the plants and the tools. Left
+off on purpose: the places of the plants and the clay, the way of the fish
+harvest, the Gyaptung road, and anything held back until the elders have read
+it. To take the two origin stories off, set `story.showTale` to `false`.
+
+All parts are open. To hold one back, change it to `false` under
 `pages` in `settings.js`. The plan suggests holding the cave until someone has
 checked it for safety and the community agrees, the juice until the food
 registration is settled, and Our story until the elders have read it.
@@ -141,17 +156,19 @@ Tick these off as the answers arrive. Each one has a place in `settings.js`.
 - [ ] Fruit: what grows, in which months, who sells it, and which juices are made → `fruit`
 - [ ] Three to five dishes with their Bugun names, which are cooked in bamboo, vegetarian options → `food`
 - [ ] Food registration (FSSAI) for juice or packed food, and whether the homestay is registered under the state scheme
-- [ ] The nettle part: the Bugun name, the makers' words, and what may be public → `nettle`
+- [ ] A yes from the two makers to be named on this website → `nettle.makersName`, `nettle.credit`
+- [ ] A yes from the teller and the elders to the two origin stories on this website → `story.showTale`
+- [ ] The words read aloud and their spellings agreed, and a voice for each → `words`
 - [ ] How Bichom keeps Pham Kho Sowai → `visit.festival`
 - [ ] The stay: homestay name, rooms, beds, bathroom, price or "ask" → `homestay`
-- [ ] How to reach: nearest town, the road, the last stretch, where the vehicle stops → `visit.reach`
+- [ ] How to reach: how long the last stretch takes, and in which months the road is bad → `visit.reach`
 - [x] The WhatsApp number → `whatsapp`
 - [ ] The name of the person who answers → `contactName`
 - [ ] The official e-ILP link, checked by a person → `permitLink`
-- [ ] The number of Bugun the community uses today → `people`
+- [ ] The number of Bugun the community uses today (the page says about 2,000, from the 2022 count of 2,075) → `people`
 - [ ] A keeper's name, and the community body that will own the domain
 - [ ] A yes from every person shown in a photo
-- [x] The KML: 15 public places and the road are on the maps → `places.js`
+- [x] The KML: 22 public places and the road are on the maps → `places.js`
 - [ ] Shops, the hotel and the bamboo craftsmen from the KML: add each only with its owner's yes
 
 ## Owning it
@@ -168,8 +185,8 @@ also read: [Wikipedia: Bichom district](https://en.wikipedia.org/wiki/Bichom_dis
 (the district created in March 2024, so the page says "Bichom village,
 Singchung sub-division"), [India Hikes](https://indiahikes.com/a-guide-to-rhododendrons)
 (the warning about pink and white flowers), [FSSAI](https://fssai.gov.in/faqs/?p=3009)
-(organic needs NPOP or PGS-India certification), and *Revival of Memory*, the
-field record of Bugun fibre work at Bichom (2026), for the nettle steps.
+(organic needs NPOP or PGS-India certification), and *The limit is in the hand*
+(Revival of Memory, 2026), the record of fieldwork at Bichom.
 
 The 14 km between Bichom and the bird's forest is a straight-line distance; the road is longer.
 

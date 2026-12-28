@@ -16,21 +16,31 @@
      short: a shorter name for the label on the map (optional)
      lat, lng: the two numbers from Google Maps
      note:  one short sentence (optional)
-     map:   "valley" (around Bichom), "road" (the road in) or "both"
+     map:   which maps it is on, with a space between: "village" (Bichom
+            itself), "valley" (around Bichom), "road" (the road in)
      walk:  a number, only for stops on the Lichini walk: 1, 2, 3 …
    ═══════════════════════════════════════════════════════════════════ */
 
 window.PLACES = [
 
+  // in the village
+  { name: "Bus stand", bugun: "", lat: 27.31134, lng: 92.59154, map: "village", note: "The market is beside it." },
+  { name: "Community hall", bugun: "", lat: 27.31103, lng: 92.59196, map: "village", note: "" },
+  { name: "Panchayat bhawan", short: "Panchayat", bugun: "", lat: 27.31077, lng: 92.59206, map: "village", note: "" },
+  { name: "Co-operative society", short: "Co-operative", bugun: "", lat: 27.31040, lng: 92.59240, map: "village", note: "" },
+  { name: "Post office", bugun: "", lat: 27.31093, lng: 92.59345, map: "village", note: "" },
+  { name: "Government school", short: "School", bugun: "", lat: 27.31050, lng: 92.59372, map: "village", note: "" },
+  { name: "The bridge", bugun: "", lat: 27.30824, lng: 92.59776, map: "village", note: "The two rivers meet just below it." },
+
   // around Bichom
-  { name: "Bichom village", bugun: "", lat: 27.31103, lng: 92.59196, map: "both",
-    note: "The community hall. The panchayat bhawan, the school, the post office, the bus stand and the market are close by." },
-  { name: "Bichom view point", short: "View point", bugun: "", lat: 27.30733, lng: 92.59718, map: "valley", walk: 1, note: "" },
+  { name: "Bichom village", bugun: "", lat: 27.31103, lng: 92.59196, map: "valley road",
+    note: "The school, the post office, the bus stand and the market are close together." },
+  { name: "Bichom view point", short: "View point", bugun: "", lat: 27.30733, lng: 92.59718, map: "village valley", walk: 1, note: "" },
   { name: "Footbridge", bugun: "", lat: 27.31148, lng: 92.57850, map: "valley", note: "" },
   { name: "Sachida village", short: "Sachida", bugun: "", lat: 27.30827, lng: 92.57071, map: "valley", note: "" },
   { name: "Footbridge", bugun: "", lat: 27.30335, lng: 92.56072, map: "valley", note: "" },
   { name: "Footbridge", bugun: "", lat: 27.30472, lng: 92.54418, map: "valley", note: "" },
-  { name: "Ditching village (Dechang)", short: "Dechang", bugun: "", lat: 27.29107, lng: 92.51323, map: "valley", note: "" },
+  { name: "Ditching village (Dechang)", short: "Ditching", bugun: "", lat: 27.29107, lng: 92.51323, map: "valley", note: "" },
   { name: "Chitu village", short: "Chitu", bugun: "", lat: 27.29036, lng: 92.59012, map: "valley", note: "" },
   { name: "Ramu village", short: "Ramu", bugun: "", lat: 27.29349, lng: 92.59778, map: "valley", note: "" },
   { name: "Where the vehicle road starts", short: "Road start", bugun: "", lat: 27.30283, lng: 92.61116, map: "valley", note: "" },
@@ -115,4 +125,19 @@ window.ROUTES = {
     27.30642,92.61311 27.30698,92.61314 27.30688,92.61107 27.30723,92.61055 27.30659,92.60923 27.30683,92.60840 27.30623,92.60481 27.30545,92.60300 \
     27.30582,92.60152 27.30547,92.60085 27.30796,92.59778 27.30890,92.59765 27.31043,92.59667 27.31150,92.59584 27.31194,92.59491 27.31078,92.59548 \
     27.30918,92.59557 27.30853,92.59458 27.30889,92.59365",
+};
+
+/* The village, traced from the chart map drawn for Bichom (satellite print
+   and village plan, 1 cm = 20 m) and checked against the GPS drive of
+   4 October 2026: the main road fits to about 5 m. In metres from the
+   top-left corner; north is up. Houses are left out on purpose. */
+window.VILLAGE = {
+  bank:   "380,0 440,20 500,40 550,60 610,80 670,100 700,110 730,140 760,140 780,160 830,170 870,200 910,220 960,250 1000,280 1040,320 1080,360 1110,400 1140,440 1160,510 1160,560 1160,610 1175,630 1160,660 1140,690 1120,700 1080,710 1040,720 990,710 960,730 920,750 900,790 870,820 840,830 790,830 730,810 680,780 630,750 580,720 530,690 480,670 430,640 360,610 300,580 250,540 210,490 150,440 100,420 50,390 0,370",
+  lower:  "0,450 70,490 130,530 190,580 260,620 320,670 380,700 450,710 510,740 580,760 640,790 690,820 740,850 790,860 850,850 920,830 980,790 1050,770 1120,760 1160,800 1200,850 1240,900",
+  upper:  "520,0 590,20 660,40 720,80 790,120 860,150 930,190 1000,230 1070,260 1130,310 1180,350 1220,400 1250,450 1270,510 1250,570 1240,630 1260,710 1300,720",
+  road:   "260,0 300,20 350,40 390,60 420,50 480,80 530,110 590,130 630,170 700,190 730,230 750,270 780,310 810,360 830,410 860,430 890,460 900,460 900,440 860,390 840,330 870,350 900,370 930,370 950,400 970,440 1010,480 1030,520 1040,560 1090,610 1110,650 1120,710 1130,760 1160,810 1200,850 1230,900",
+  lane:   "80,380 130,410 180,430 230,450 280,480 330,520 370,550 430,570 480,590 540,620 600,660 640,680 690,690 760,680",
+  paths:  ["740,330 710,340 680,350 660,380", "740,270 740,300 740,330 780,340 810,340", "690,350 740,350 780,370 820,390", "720,200 750,200 780,210 810,240 830,270 840,320", "970,320 970,370 990,400 1020,430", "980,490 1000,530 1010,570 1020,610 1030,650"],
+  ground: "570,400 600,370 640,350 680,340 700,360 710,400 710,450 700,480 670,500 640,520 600,510 580,500 570,460",
+  school: "920,550 950,540 980,560 990,590 990,620 960,630 930,630 920,600"
 };
